@@ -1,38 +1,23 @@
-// Latihan 1
-const testMurid = (nilai) => {
-  const grade =
-    nilai >= 90
-      ? "Nilai A"
-      : nilai >= 80
-        ? "Nilai B"
-        : nilai >= 70
-          ? "Nilai C"
-          : "Nilai D";
+// for (let i = 1; i <= 5; i++){
+//   console.log(`looping ke ${i}`);
+// }
 
-  return grade;
-};
+// let i = 1
 
-console.log(testMurid(20));
+// while (i < 5){
+//   i++
+//   console.log(`looping ke ${i}`);
+// }
 
-// Latihan 2
-const ageCheck = (age) => {
-  const checkAge =
-    age >= 21
-      ? "Boleh Masuk"
-      : age < 21
-        ? "Gaboleh! Titit Masih Kecil!"
-        : "Input Umur?";
-  return checkAge
-};
+const fruits = ["Manggo", "Apple", "Orange", "Markisa"];
 
-console.log(ageCheck(20));
-
-
-// Latihan 3
-const checkModulus = (angka) => {
-  const check = angka % 2 === 0 ? "Genap" : angka % 2 !== 0 ? "Ganjil" : "Input number?";
-
-  return check
+// For..OF
+for (const fruit of fruits){
+  console.log(fruit);
 }
 
-console.log(checkModulus(20));
+// ForEach
+fruits.forEach((num) => {
+  console.log(`Buah: ${num}`);
+  
+})
