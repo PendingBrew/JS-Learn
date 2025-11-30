@@ -1,23 +1,27 @@
-// for (let i = 1; i <= 5; i++){
-//   console.log(`looping ke ${i}`);
+// latihan 1
+// for (let i = 1; i <= 10; i++){
+//   console.log(i);
 // }
 
-// let i = 1
+// latihan 2
+let angka = 1;
 
-// while (i < 5){
-//   i++
-//   console.log(`looping ke ${i}`);
-// }
-
-const fruits = ["Manggo", "Apple", "Orange", "Markisa"];
-
-// For..OF
-for (const fruit of fruits){
-  console.log(fruit);
+while (angka < 20) {
+ angka % 2 === 0 && console.log(angka);
+ angka++
 }
 
-// ForEach
-fruits.forEach((num) => {
-  console.log(`Buah: ${num}`);
-  
+// Latihan 3
+const animals = ["kucing", "anjing", "ular", "burung"];
+for(const animal of animals){
+  console.log(animal);
+}
+
+
+
+// latihan 4
+const nums = [2, 4, 6, 8];
+
+nums.forEach((num) => {
+  console.log(num * 2);
 })
