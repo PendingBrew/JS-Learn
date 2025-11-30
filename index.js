@@ -1,18 +1,21 @@
-(() => {
-  function CountOne() {
-    const numberEl = document.querySelector('h3');
-    if (!numberEl) {
-      console.warn('Elemen <h3> tidak ditemukan untuk di-increment.');
-      return;
-    }
+// Latihan A
+function sayHai() {
+  console.log(`Hai Eka!`);
+}
 
-    const text = (numberEl.textContent || '').trim();
-    const current = parseInt(text, 10);
-    const safeCurrent = Number.isNaN(current) ? 0 : current;
 
-    numberEl.textContent = String(safeCurrent + 1);
-  }
+// Latihan B
+function kaliDua(number) {
+  return number * 2;
+}
 
-  // Pastikan fungsi tersedia di global window untuk onclick="CountOne()"
-  window.CountOne = CountOne;
-})();
+console.log(kaliDua(5));
+
+// Latihan C
+function hitungDiscount(harga, discount) {
+  const jumlahDiscount = (harga * discount) / 100;
+  const afterDiscount = harga - jumlahDiscount
+  return afterDiscount;
+}
+
+console.log(hitungDiscount(10000, 20));
