@@ -1,64 +1,55 @@
-// Latihan 1
-type Car = {
-  brand: string;
-  year: number;
+// Soal 1
+function greet(name: string, age: number): string {
+  return `Hello ${name}, ${age} years old`;
 }
 
-let car:Car = {
-  brand: "Toyota",
-  year: 1942
+console.log(greet("Eka", 24));
+
+
+// Soal 2
+const calculateTax = (price:number, tax:number):number => {
+
+  return price + (price * tax / 100);
 }
 
-// latihan 2
-type Account ={
-  username:string,
-  password:string,
-  bio?: string,
+console.log(calculateTax(100000, 10));
+
+
+// Soal 3
+type AuthCheck = (password: string) => boolean;
+
+
+const checkPass: AuthCheck = (password) => password === "rahasia";
+
+console.log(checkPass("rahasia"));
+
+
+// Soal 4
+type ApiResponse = {
+  success: boolean;
+  data?: string;
+  error?: string;
 }
 
-let account:Account = {
-  username: "Cecep Ganteng",
-  password: "lalaland"
-  // bio ga isi karena optional
+let response: ApiResponse = {
+  success: true,
+  data: "Semua data kelamin mu ada disini!",
+  error: "belum ada error sih"
 }
 
-
-// latihan 3
-type Transactions = {
-  readonly id: number;
-  amount: number;
-  status: string;
+function handleResponse(res: ApiResponse):string {
+  return (res.success === true) ? "Success!" + res.data : "Error!" + res.error
 }
 
-let transaction: Transactions = {
-  id: 21330,
-  amount: 23400,
-  status: "Aman"
+console.log(handleResponse(response));
+
+
+
+// Soal 5
+function logActivity(activity: string):void {
+  console.log(activity);
 }
 
-// transaction.id = 4000;
-
-
-// Latihan 4
-type Profiles = {
-  name: string;
-  age: number;
-  address: {
-    city: string;
-    country: string;
-  }
+function fatalError(message: string): never {
+  throw new Error(message)
 }
-
-
-let profile: Profiles ={
-  name: "Cecep Ganteng",
-  age: 32,
-  address: {
-    city: "Pasuruan",
-    country: "Indog"
-  }
-}
-
-
-
-// Latihan 5 gaperlu buat karena latihan 1 s/d 4 pake type alias semua
