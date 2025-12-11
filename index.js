@@ -1,27 +1,34 @@
-// latihan 1
-// for (let i = 1; i <= 10; i++){
-//   console.log(i);
-// }
+// Soal 1 = shallow copy
+const user = {
+  name: "Eka",
+  hobbies: ["running", "gaming"]
+};
 
-// latihan 2
-let angka = 1;
+const copyUser = {...user}
 
-while (angka < 20) {
- angka % 2 === 0 && console.log(angka);
- angka++
-}
+copyUser.hobbies.push("anjing")
 
-// Latihan 3
-const animals = ["kucing", "anjing", "ular", "burung"];
-for(const animal of animals){
-  console.log(animal);
-}
+console.log(user);
 
 
+// SOAL 2 — Reference Trap (jebakan non-primitive)
+const a = [1, 2, 3];
+const b = [...a];
 
-// latihan 4
-const nums = [2, 4, 6, 8];
+b.push(5);
 
-nums.forEach((num) => {
-  console.log(num * 2);
-})
+console.log(a);
+
+
+// SOAL 3 — Deep Clone (structuredClone)
+const order = {
+  id: 1,
+  items: [
+    { name: "Nasi Goreng", qty: 1 },
+    { name: "Es Teh", qty: 2 }
+  ]
+};
+
+const newOrder = structuredClone(order);
+newOrder.items[0].qty = 10
+console.log(order);
