@@ -1,25 +1,64 @@
-// let price: number = 25000;
-// let age: number = 23;
-// let name: string = "Cecep Ganteng";
-// let rating: number = 5;
-// let isActive: boolean = true;
-// let isAdmin: boolean = false;
-// let value: unknown = "hello";
+// Latihan 1
+type Car = {
+  brand: string;
+  year: number;
+}
 
+let car:Car = {
+  brand: "Toyota",
+  year: 1942
+}
 
-// // array types
-// let scores: number[] = [90, 80, 20];
-// let names: string[] = ["Eka", "Budi", "Adiguna", "Lancau"];
+// latihan 2
+type Account ={
+  username:string,
+  password:string,
+  bio?: string,
+}
 
-// // Tuple (array dengan panjang & tipe tetap)
-// let location: [number, number] = [-8.5994, 21312.249193]; //latitude, longtitude
-
-
-let data: unknown = "hello";
-
-if (typeof data === "string") {
-  console.log(data.toUpperCase());
+let account:Account = {
+  username: "Cecep Ganteng",
+  password: "lalaland"
+  // bio ga isi karena optional
 }
 
 
-let age: number = 20;
+// latihan 3
+type Transactions = {
+  readonly id: number;
+  amount: number;
+  status: string;
+}
+
+let transaction: Transactions = {
+  id: 21330,
+  amount: 23400,
+  status: "Aman"
+}
+
+// transaction.id = 4000;
+
+
+// Latihan 4
+type Profiles = {
+  name: string;
+  age: number;
+  address: {
+    city: string;
+    country: string;
+  }
+}
+
+
+let profile: Profiles ={
+  name: "Cecep Ganteng",
+  age: 32,
+  address: {
+    city: "Pasuruan",
+    country: "Indog"
+  }
+}
+
+
+
+// Latihan 5 gaperlu buat karena latihan 1 s/d 4 pake type alias semua
